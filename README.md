@@ -27,7 +27,12 @@ that keeps running when nobody is watching.
 </table>
 
 Also: [**laravel-maintenance**](https://github.com/axvilab/laravel-maintenance), advanced maintenance mode
-for Laravel. Everything lives in [@axvilab](https://github.com/axvilab).
+for Laravel, and four Rust crates for SeaORM:
+[sluggable](https://github.com/axvilab/sea-orm-sluggable),
+[soft-delete](https://github.com/axvilab/sea-orm-soft-delete),
+[relations-kit](https://github.com/axvilab/sea-orm-relations-kit) and
+[taggable](https://github.com/axvilab/sea-orm-taggable).
+Everything lives in [@axvilab](https://github.com/axvilab).
 
 ### 📚 Books
 
