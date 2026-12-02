@@ -39,6 +39,17 @@ Everything lives in [@axvilab](https://github.com/axvilab).
 <table>
   <tr>
     <td width="160" valign="top">
+      <a href="https://leanpub.com/laravel-rust-in-practice"><img src="assets/laravel-rust-book.png" alt="Laravel Rust in Practice" width="150"></a>
+    </td>
+    <td valign="top">
+      <b><a href="https://leanpub.com/laravel-rust-in-practice">Laravel Rust in Practice</a></b> <sup>new</sup>
+      <br>A real blog with the official Laravel for Rust, from <code>laravel new</code> to your own server:
+      queues, htmx, WebSockets, workflows, Inertia and 78 tests. 20 chapters, updated as the framework moves.
+      <br><a href="https://github.com/axvilab/laravel-rust-in-practice">Companion code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="160" valign="top">
       <a href="https://leanpub.com/rust-for-laravel-developers"><img src="assets/rust-book.png" alt="Rust for Laravel Developers" width="150"></a>
     </td>
     <td valign="top">
