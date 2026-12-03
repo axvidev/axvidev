@@ -26,8 +26,14 @@ that keeps running when nobody is watching.
   </tr>
 </table>
 
+For Laravel Rust, I contribute to the framework and maintain four packages:
+[laravel-nestedset](https://github.com/axvilab/laravel-nestedset-rs) (trees),
+[laravel-comments](https://github.com/axvilab/laravel-comments-rs),
+[laravel-maintenance](https://github.com/axvilab/laravel-maintenance-rs) and
+[laravel-template-engine](https://github.com/axvilab/laravel-template-engine-rs) (emails and documents your team edits).
+
 Also: [**laravel-maintenance**](https://github.com/axvilab/laravel-maintenance), advanced maintenance mode
-for Laravel, and four Rust crates for SeaORM:
+for Laravel PHP, and four Rust crates for SeaORM:
 [sluggable](https://github.com/axvilab/sea-orm-sluggable),
 [soft-delete](https://github.com/axvilab/sea-orm-soft-delete),
 [relations-kit](https://github.com/axvilab/sea-orm-relations-kit) and
