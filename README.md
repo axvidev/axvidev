@@ -91,7 +91,7 @@ Everything lives in [@axvilab](https://github.com/axvilab).
 
 ### 📫 Where to find me
 
-[![axvi.dev](https://img.shields.io/badge/axvi.dev-F5A623?style=for-the-badge&logo=googlechrome&logoColor=black)](https://axvi.dev)
-[![X](https://img.shields.io/badge/@AxviDev-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AxviDev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/axvi/)
-[![Leanpub](https://img.shields.io/badge/Leanpub-262425?style=for-the-badge&logo=leanpub&logoColor=white)](https://leanpub.com/u/axvi)
+[![axvi.dev](badges/axvi-dev.svg)](https://axvi.dev)
+[![X](badges/x.svg)](https://x.com/AxviDev)
+[![LinkedIn](badges/linkedin.svg)](https://www.linkedin.com/in/axvi/)
+[![Leanpub](badges/leanpub.svg)](https://leanpub.com/u/axvi)
