@@ -11,26 +11,31 @@ that keeps running when nobody is watching.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/axvilab/wiretap"><img src="assets/wiretap.png" alt="Wiretap"></a>
-      <br><b><a href="https://github.com/axvilab/wiretap">Wiretap</a></b>
-      <br>Self-hosted inspector and monitoring for Laravel: request traces, N+1 detection, jobs,
-      a mail catcher and uptime checks in one Docker image.
+    <td width="33%" valign="top">
+      <a href="https://axvi.dev/projects/navis"><img src="assets/navis.png" alt="Navis"></a>
+      <br><b><a href="https://axvi.dev/projects/navis">Navis</a></b> · <a href="https://github.com/axvilab/navis-rs">code</a>
+      <br>An admin panel for Laravel Rust, made from your models: tables, forms, filters, dashboards and actions.
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/axvilab/wsbro"><img src="assets/wsbro.png" alt="WSBro"></a>
-      <br><b><a href="https://github.com/axvilab/wsbro">WSBro</a></b>
-      <br>Pusher-compatible WebSocket server in Go. A drop-in for Laravel broadcasting,
-      one 20 MB binary with a live dashboard.
+    <td width="33%" valign="top">
+      <a href="https://axvi.dev/projects/wsbro"><img src="assets/wsbro.png" alt="WSBro"></a>
+      <br><b><a href="https://axvi.dev/projects/wsbro">WSBro</a></b> · <a href="https://github.com/axvilab/wsbro">code</a>
+      <br>A WebSocket server for Laravel in one Go binary. It speaks Pusher's protocol, so broadcasting and Echo work unchanged.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://axvi.dev/projects/wiretap"><img src="assets/wiretap.png" alt="Wiretap"></a>
+      <br><b><a href="https://axvi.dev/projects/wiretap">Wiretap</a></b> · <a href="https://github.com/axvilab/wiretap">code</a>
+      <br>A self-hosted inspector for Laravel: requests, queries, jobs, mail and uptime in one place.
     </td>
   </tr>
 </table>
 
-For Laravel Rust, I contribute to the framework and maintain four packages:
+For Laravel Rust, I contribute to the framework and maintain six packages:
 [laravel-nestedset](https://github.com/axvilab/laravel-nestedset-rs) (trees),
 [laravel-comments](https://github.com/axvilab/laravel-comments-rs),
-[laravel-maintenance](https://github.com/axvilab/laravel-maintenance-rs) and
-[laravel-template-engine](https://github.com/axvilab/laravel-template-engine-rs) (emails and documents your team edits).
+[laravel-mailing-list](https://github.com/axvilab/laravel-mailing-list-rs) (newsletters from your own app),
+[laravel-template-engine](https://github.com/axvilab/laravel-template-engine-rs) (emails and documents your team edits),
+[laravel-idempotency](https://github.com/axvilab/laravel-idempotency-rs) and
+[laravel-maintenance](https://github.com/axvilab/laravel-maintenance-rs).
 
 Also: [**laravel-maintenance**](https://github.com/axvilab/laravel-maintenance), advanced maintenance mode
 for Laravel PHP, and four Rust crates for SeaORM:
