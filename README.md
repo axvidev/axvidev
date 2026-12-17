@@ -1,4 +1,7 @@
-<p align="center"><img src="banner.png" alt="AxVi: build, write, ship" width="100%"></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
+  <img src="banner-light.png" alt="AxVi: build, write, ship" width="100%">
+</picture>
 
 ### Hi, I'm Vitaly 👋
 
