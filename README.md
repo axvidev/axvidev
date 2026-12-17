@@ -32,21 +32,27 @@ that keeps running when nobody is watching.
   </tr>
 </table>
 
-For Laravel Rust, I contribute to the framework and maintain six packages:
-[laravel-nestedset](https://github.com/axvilab/laravel-nestedset-rs) (trees),
-[laravel-comments](https://github.com/axvilab/laravel-comments-rs),
-[laravel-mailing-list](https://github.com/axvilab/laravel-mailing-list-rs) (newsletters from your own app),
-[laravel-template-engine](https://github.com/axvilab/laravel-template-engine-rs) (emails and documents your team edits),
-[laravel-idempotency](https://github.com/axvilab/laravel-idempotency-rs) and
-[laravel-maintenance](https://github.com/axvilab/laravel-maintenance-rs).
+### 📦 Packages
 
-Also: [**laravel-maintenance**](https://github.com/axvilab/laravel-maintenance), advanced maintenance mode
-for Laravel PHP, and four Rust crates for SeaORM:
-[sluggable](https://github.com/axvilab/sea-orm-sluggable),
-[soft-delete](https://github.com/axvilab/sea-orm-soft-delete),
-[relations-kit](https://github.com/axvilab/sea-orm-relations-kit) and
-[taggable](https://github.com/axvilab/sea-orm-taggable).
-Everything lives in [@axvilab](https://github.com/axvilab).
+**For Laravel Rust.** I also contribute to the [framework](https://github.com/laravel/rust-framework) itself.
+
+- [**laravel-nestedset**](https://github.com/axvilab/laravel-nestedset-rs): trees in one table
+- [**laravel-comments**](https://github.com/axvilab/laravel-comments-rs): threads, moderation and reactions
+- [**laravel-mailing-list**](https://github.com/axvilab/laravel-mailing-list-rs): newsletters from your own app
+- [**laravel-template-engine**](https://github.com/axvilab/laravel-template-engine-rs): emails and documents your team edits
+- [**laravel-idempotency**](https://github.com/axvilab/laravel-idempotency-rs): a POST sent twice runs once
+- [**laravel-maintenance**](https://github.com/axvilab/laravel-maintenance-rs): maintenance mode that every server sees
+
+**For Laravel on PHP**
+
+- [**laravel-maintenance**](https://github.com/axvilab/laravel-maintenance): maintenance mode with bypass links and scheduled windows
+
+**For SeaORM**
+
+- [**relations-kit**](https://github.com/axvilab/sea-orm-relations-kit): polymorphic and many-to-many relations
+- [**soft-delete**](https://github.com/axvilab/sea-orm-soft-delete): trash, restore and prune
+- [**sluggable**](https://github.com/axvilab/sea-orm-sluggable): unique, readable slugs
+- [**taggable**](https://github.com/axvilab/sea-orm-taggable): tags for any entity
 
 ### 📚 Books
 
@@ -102,4 +108,6 @@ Everything lives in [@axvilab](https://github.com/axvilab).
 [![axvi.dev](badges/axvi-dev.svg)](https://axvi.dev)
 [![X](badges/x.svg)](https://x.com/AxviDev)
 [![LinkedIn](badges/linkedin.svg)](https://www.linkedin.com/in/axvi/)
+[![Reddit](badges/reddit.svg)](https://www.reddit.com/user/axvidev/)
+[![Mastodon](badges/mastodon.svg)](https://mastodon.social/@AxviDev)
 [![Leanpub](badges/leanpub.svg)](https://leanpub.com/u/axvi)
