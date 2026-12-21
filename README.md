@@ -16,7 +16,7 @@ that keeps running when nobody is watching.
   <tr>
     <td width="33%" valign="top">
       <a href="https://axvi.dev/projects/navis"><img src="assets/navis.png" alt="Navis"></a>
-      <br><b><a href="https://axvi.dev/projects/navis">Navis</a></b> · <a href="https://github.com/axvilab/navis-rs">code</a>
+      <br><b><a href="https://axvi.dev/projects/navis">Navis</a></b> · <a href="https://navis.axvi.dev">demo</a> · <a href="https://github.com/axvilab/navis-rs">code</a>
       <br>An admin panel for Laravel Rust, made from your models: tables, forms, filters, dashboards and actions.
     </td>
     <td width="33%" valign="top">
@@ -36,12 +36,17 @@ that keeps running when nobody is watching.
 
 **For Laravel Rust.** I also contribute to the [framework](https://github.com/laravel/rust-framework) itself.
 
+- [**laravel-duckdb**](https://github.com/axvilab/laravel-duckdb-rs): DuckDB for reports, search and vectors
 - [**laravel-nestedset**](https://github.com/axvilab/laravel-nestedset-rs): trees in one table
 - [**laravel-comments**](https://github.com/axvilab/laravel-comments-rs): threads, moderation and reactions
 - [**laravel-mailing-list**](https://github.com/axvilab/laravel-mailing-list-rs): newsletters from your own app
 - [**laravel-template-engine**](https://github.com/axvilab/laravel-template-engine-rs): emails and documents your team edits
 - [**laravel-idempotency**](https://github.com/axvilab/laravel-idempotency-rs): a POST sent twice runs once
 - [**laravel-maintenance**](https://github.com/axvilab/laravel-maintenance-rs): maintenance mode that every server sees
+
+**For Navis**
+
+- [**navis-duckdb**](https://github.com/axvilab/navis-rs/tree/main/navis-duckdb): tables of the panel over DuckDB
 
 **For Laravel on PHP**
 
