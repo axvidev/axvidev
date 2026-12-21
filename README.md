@@ -26,8 +26,8 @@ that keeps running when nobody is watching.
     </td>
     <td width="33%" valign="top">
       <a href="https://axvi.dev/projects/wiretap"><img src="assets/wiretap.png" alt="Wiretap"></a>
-      <br><b><a href="https://axvi.dev/projects/wiretap">Wiretap</a></b> · <a href="https://github.com/axvilab/wiretap">code</a>
-      <br>A self-hosted inspector for Laravel: requests, queries, jobs, mail and uptime in one place.
+      <br><b><a href="https://axvi.dev/projects/wiretap">Wiretap</a></b> · <a href="https://wiretap.axvi.dev">demo</a> · <a href="https://github.com/axvilab/wiretap">code</a>
+      <br>Telescope and Ray for Laravel in PHP, Rust and Go, on your own server. A request through all three is one trace.
     </td>
   </tr>
 </table>
